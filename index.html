@@ -1,0 +1,795 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stallion Tree Professionals | Luxury Tree Services Evans, GA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        /* Modern Luxury Theme Styles System */
+        :root {
+            --primary-dark: #0f2c22; /* Premium Deep Emerald */
+            --accent-gold: #c5a880;  /* Subtle Muted Gold */
+            --text-dark: #2d3748;
+            --text-light: #f7fafc;
+            --bg-light: #fdfbf7;     /* Off-White Linen Warmth */
+            --transition-speed: 0.4s;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        h1, h2, h3, .brand-name {
+            font-family: 'Cormorant Garamond', serif;
+            font-weight: 600;
+        }
+
+        /* Top Bar Announcement */
+        .top-bar {
+            background-color: var(--primary-dark);
+            color: var(--accent-gold);
+            text-align: center;
+            font-size: 0.85rem;
+            padding: 8px 10px;
+            letter-spacing: 2px;
+            font-weight: 600;
+            border-bottom: 1px solid rgba(197, 168, 128, 0.3);
+            text-transform: uppercase;
+        }
+
+        /* Luxury Header & Navigation */
+        header {
+            background-color: #ffffff;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+        }
+
+        .header-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 20px;
+        }
+
+        .logo-area {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            text-decoration: none;
+        }
+
+        .logo-img {
+            height: 60px;
+            width: auto;
+            object-fit: contain;
+        }
+
+        .brand-title {
+            color: var(--primary-dark);
+            font-size: 1.8rem;
+            letter-spacing: 1px;
+            line-height: 1.1;
+        }
+
+        .brand-subtitle {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            color: var(--accent-gold);
+            letter-spacing: 3px;
+            display: block;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: var(--primary-dark);
+            font-weight: 500;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: color var(--transition-speed);
+            position: relative;
+            padding-bottom: 5px;
+        }
+
+        nav ul li a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background-color: var(--accent-gold);
+            transition: width var(--transition-speed);
+        }
+
+        nav ul li a:hover::after {
+            width: 100%;
+        }
+
+        nav ul li a:hover {
+            color: var(--accent-gold);
+        }
+
+        /* Hero Section */
+        .hero-section {
+            position: relative;
+            background: linear-gradient(rgba(15, 44, 34, 0.75), rgba(15, 44, 34, 0.75)), 
+                        url('https://i.ytimg.com/vi/4gB5u5Yg050/maxresdefault.jpg') center/cover no-repeat;
+            padding: 160px 20px;
+            color: var(--text-light);
+            text-align: center;
+        }
+
+        .hero-content {
+            max-width: 850px;
+            margin: 0 auto;
+        }
+
+        .hero-section h1 {
+            font-size: 4rem;
+            margin-bottom: 20px;
+            letter-spacing: 2px;
+            line-height: 1.2;
+        }
+
+        .hero-section p {
+            font-size: 1.15rem;
+            margin-bottom: 40px;
+            font-weight: 300;
+            letter-spacing: 1px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-btn {
+            display: inline-block;
+            background-color: var(--accent-gold);
+            color: var(--primary-dark);
+            padding: 15px 40px;
+            text-decoration: none;
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            letter-spacing: 2px;
+            border: 1px solid var(--accent-gold);
+            transition: all var(--transition-speed);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        .cta-btn:hover {
+            background-color: transparent;
+            color: var(--text-light);
+            border-color: var(--text-light);
+        }
+
+        /* Global Section Wrapper */
+        section {
+            padding: 90px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-header h2 {
+            font-size: 3rem;
+            color: var(--primary-dark);
+            margin-bottom: 15px;
+        }
+
+        .section-header .divider {
+            width: 80px;
+            height: 2px;
+            background-color: var(--accent-gold);
+            margin: 0 auto 15px auto;
+        }
+
+        /* About Us Section */
+        .about-layout {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .about-text h3 {
+            font-size: 2rem;
+            color: var(--primary-dark);
+            margin-bottom: 20px;
+        }
+
+        .about-text p {
+            margin-bottom: 25px;
+            color: #555;
+            font-size: 1rem;
+        }
+
+        .about-link {
+            color: var(--primary-dark);
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            letter-spacing: 1px;
+            text-decoration: none;
+            border-bottom: 2px solid var(--accent-gold);
+            padding-bottom: 5px;
+            transition: color var(--transition-speed);
+        }
+
+        .about-link:hover {
+            color: var(--accent-gold);
+        }
+
+        .about-img-frame {
+            position: relative;
+            border: 1px solid var(--accent-gold);
+            padding: 15px;
+        }
+
+        .about-img {
+            width: 100%;
+            height: auto;
+            display: block;
+            object-fit: cover;
+        }
+
+        /* Services Cards Grid */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+
+        .service-card {
+            background: #ffffff;
+            border-radius: 0px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+            border: 1px solid #eaeaea;
+            transition: transform var(--transition-speed), box-shadow var(--transition-speed);
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(15,44,34,0.1);
+        }
+
+        .service-img-wrapper {
+            height: 240px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .service-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform var(--transition-speed);
+        }
+
+        .service-card:hover img {
+            transform: scale(1.08);
+        }
+
+        .service-info {
+            padding: 30px;
+        }
+
+        .service-info h3 {
+            font-size: 1.6rem;
+            color: var(--primary-dark);
+            margin-bottom: 15px;
+        }
+
+        .service-info p {
+            color: #666;
+            font-size: 0.95rem;
+            margin-bottom: 20px;
+        }
+
+        .explore-container {
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        /* Customer Reviews */
+        .reviews-bg {
+            background-color: #0f2c22;
+            color: var(--text-light);
+        }
+        
+        .reviews-bg .section-header h2 {
+            color: var(--text-light);
+        }
+
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .review-card {
+            background-color: rgba(255,255,255,0.05);
+            padding: 40px 30px;
+            border: 1px solid rgba(197, 168, 128, 0.2);
+            position: relative;
+        }
+
+        .review-stars {
+            color: var(--accent-gold);
+            margin-bottom: 15px;
+            font-size: 0.9rem;
+        }
+
+        .review-card p {
+            font-style: italic;
+            font-size: 0.95rem;
+            color: #e2e8f0;
+            margin-bottom: 20px;
+        }
+
+        .review-author {
+            font-weight: 600;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--accent-gold);
+        }
+
+        /* FAQs System */
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background-color: #ffffff;
+            margin-bottom: 15px;
+            border: 1px solid #eaeaea;
+        }
+
+        .faq-question {
+            padding: 22px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+            user-select: none;
+        }
+
+        .faq-question h3 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.05rem;
+            font-weight: 600;
+            color: var(--primary-dark);
+        }
+
+        .faq-icon {
+            transition: transform var(--transition-speed);
+            color: var(--accent-gold);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height var(--transition-speed) ease-out;
+            background-color: #fafafa;
+        }
+
+        .faq-answer-content {
+            padding: 0 30px 25px 30px;
+            color: #555;
+            font-size: 0.95rem;
+        }
+
+        /* Open States for FAQ via JS toggle code */
+        .faq-item.active .faq-answer {
+            max-height: 200px;
+        }
+
+        .faq-item.active .faq-icon {
+            transform: rotate(180deg);
+        }
+
+        /* Premium Modular Footer Grid */
+        footer {
+            background-color: #0b1e17;
+            color: #a0aec0;
+            padding-top: 80px;
+            font-size: 0.9rem;
+            border-top: 3px solid var(--accent-gold);
+        }
+
+        .footer-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            padding: 0 20px 50px 20px;
+        }
+
+        .footer-col h4 {
+            color: var(--text-light);
+            font-size: 1.2rem;
+            margin-bottom: 25px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            position: relative;
+        }
+
+        .footer-col h4::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: -8px;
+            width: 35px;
+            height: 2px;
+            background-color: var(--accent-gold);
+        }
+
+        .footer-col ul {
+            list-style: none;
+        }
+
+        .footer-col ul li {
+            margin-bottom: 12px;
+        }
+
+        .footer-col ul li a {
+            color: #a0aec0;
+            text-decoration: none;
+            transition: color var(--transition-speed);
+        }
+
+        .footer-col ul li a:hover {
+            color: var(--accent-gold);
+            padding-left: 5px;
+        }
+
+        .contact-list-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            margin-bottom: 15px;
+            line-height: 1.4;
+        }
+
+        .contact-list-item i {
+            color: var(--accent-gold);
+            margin-top: 3px;
+        }
+
+        .map-wrapper {
+            width: 100%;
+            height: 200px;
+            overflow: hidden;
+            border: 1px solid rgba(197, 168, 128, 0.2);
+        }
+
+        .map-wrapper iframe {
+            width: 100% !important;
+            height: 100% !important;
+        }
+
+        .footer-bottom {
+            background-color: #071410;
+            padding: 25px 20px;
+            text-align: center;
+            font-size: 0.8rem;
+            letter-spacing: 1px;
+            border-top: 1px solid rgba(255,255,255,0.05);
+        }
+
+        /* Mobile Responsive Configurations */
+        @media (max-width: 768px) {
+            .header-container {
+                flex-direction: column;
+                gap: 20px;
+            }
+            nav ul {
+                gap: 15px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            .hero-section h1 {
+                font-size: 2.5rem;
+            }
+            .about-layout {
+                grid-template-columns: 1fr;
+            }
+            section {
+                padding: 60px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="top-bar">
+        <i class="fa-solid fa-bolt-lightning"></i> 24-Hour Emergency Response Services Available
+    </div>
+
+    <header>
+        <div class="header-container">
+            <a href="#" class="logo-area">
+                <img src="https://stalliontreeprofessionals.com/wp-content/uploads/2025/10/Stallion-Logo.png" alt="Stallion Tree Professionals Logo" class="logo-img">
+                <div>
+                    <h2 class="brand-title">Stallion Tree<span class="brand-subtitle">Professionals</span></h2>
+                </div>
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#faqs">FAQs</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero-section" id="home">
+        <div class="hero-content">
+            <h1>Complete Tree Care and Expert Removal Services In Evans, GA
+</h1>
+            <p>At, Stallion Tree Professionals, we offer crane-assisted tree removal, tree transplanting, and trimming services throughout Evans, GA. Our services extend beyond routine care; we grow dynamic, well-balanced landscapes that enhance both beauty and safety.
+
+</p>
+            <a href="tel:7068630059" class="cta-btn"><i class="fa-solid fa-phone"></i> Call (706) 863-0059 Now</a>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="about-layout">
+            <div class="about-text">
+                <h3 class="brand-name">Trusted Experts, Elevating Outdoor Spaces in Evans, GA
+</h3>
+                <p>At Stallion Tree Professionals, we nurture every lawn to its fullest potential. Our team provides a wide range of professional tree and landscape management solutions for homes and businesses. Serving Evans, GA, our skilled arborists manage everything from detailed pruning to challenging removals with precision and care. By combining modern techniques with environmentally conscious practices, we deliver results that protect your property, enhance curb appeal, and stand as our testimony to quality and reliability.
+
+</p>
+                <p>From initial evaluation to thorough site cleanup, our crews adhere strictly to premium, industry-approved structural tree preservation standards. We treat every yard with individual care, preventing potential hazards and dramatically amplifying property valuation safely.</p>
+                <a href="https://stalliontreeprofessionals.com/about-us/" class="about-link" target="_blank">Learn More About Us <i class="fa-solid fa-arrow-right-long"></i></a>
+            </div>
+            <div class="about-img-frame">
+                <img src="https://www.davey.com/media/4etcvlas/tree-trimming-and-pruning.jpg?rxy=0.10697817399323702,0.539632495486122&width=1200&height=630&v=1da4d4c853139e0&format=webp&quality=80" alt="Professional tree trimming service in action" class="about-img">
+            </div>
+        </div>
+    </section>
+
+    <div style="background-color: #f4f1ea;">
+        <section id="services">
+            <div class="section-header">
+                <h2>Our Premium Services</h2>
+                <div class="divider"></div>
+                <p style="color: #666; max-width: 600px; margin: 0 auto;">Responsible, time-tested and industry-approved techniques designed to safely manage and beautify your landscape investment.</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-img-wrapper">
+                        <img src="https://i.ytimg.com/vi/4gB5u5Yg050/maxresdefault.jpg" alt="Tree Removal Service">
+                    </div>
+                    <div class="service-info">
+                        <h3>Tree Removal Service</h3>
+                        <p>Sometimes structures have got to go to prevent property structural impacts. We safely remove dead or damaged items near underground lines, driveways, or sidewalks with specialized commercial rigs.</p>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-img-wrapper">
+                        <img src="https://www.davey.com/media/4etcvlas/tree-trimming-and-pruning.jpg?rxy=0.10697817399323702,0.539632495486122&width=1200&height=630&v=1da4d4c853139e0&format=webp&quality=80" alt="Tree Trimming and Pruning Service">
+                    </div>
+                    <div class="service-info">
+                        <h3>Tree Trimming & Pruning</h3>
+                        <p>Protect assets and emphasize organic aesthetics. Removing dead, diseased wood blocks or clearance paths away from critical roofs, pool screening systems, and overhead structures safely.</p>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-img-wrapper">
+                        <img src="https://avatars.mds.yandex.net/i?id=7a2eeb0e16a264e695557ae233def54fa6c5a787-9151019-images-thumbs&n=13" alt="Mulching and Stump Grinding Service">
+                    </div>
+                    <div class="service-info">
+                        <h3>Professional Mulching</h3>
+                        <p>Utilizing high-end rotatory discs to recycle organic material back to the soil base, optimizing hydration layers, eliminating weed production, and stabilizing pristine visual property layout.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="explore-container">
+                <a href="https://stalliontreeprofessionals.com/services/" class="cta-btn" target="_blank">Explore Comprehensive Services</a>
+            </div>
+        </section>
+    </div>
+
+    <div class="reviews-bg">
+        <section id="reviews">
+            <div class="section-header">
+                <h2>Client Experiences</h2>
+                <div class="divider"></div>
+                <p style="color: #cbd5e0;">See why property owners throughout Evans, GA trust us with their critical tree needs year after year.</p>
+            </div>
+
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p>"I highly recommend Stallion Tree Professionals to provide excellent service. We had two large trees removed and their cost was very reasonable. Workers were outstanding and went above and beyond. I would definitely hire again!"</p>
+                    <div class="review-author">— Verified Homeowner Review</div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p>"Awesome tree service, excellent debris clean up! Communication was prompt, professional, safety conscious, and they did an excellent job at a highly affordable price point. Highly recommended."</p>
+                    <div class="review-author">— Michael M.</div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p>"Their response times are fantastic. When bad storms hit our area, they were safe, careful not to damage our surrounding landscape, and left our yard entirely immaculate. True professionals!"</p>
+                    <div class="review-author">— Local Resident</div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <section id="faqs">
+        <div class="section-header">
+            <h2>Frequently Asked Questions</h2>
+            <div class="divider"></div>
+        </div>
+
+        <div class="faq-container">
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>Do you offer emergency response assistance?</h3>
+                    <i class="fa-solid fa-chevron-down faq-icon"></i>
+                </div>
+                <div class="faq-answer">
+                    <div class="faq-answer-content">
+                        Yes, we feature dedicated 24 hours emergency storm clean-up and structural damage resolution support options throughout local geographic sectors when unpredictable storm threats hit.
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>Are you fully insured and certified?</h3>
+                    <i class="fa-solid fa-chevron-down faq-icon"></i>
+                </div>
+                <div class="faq-answer">
+                    <div class="faq-answer-content">
+                        Absolutely. Stallion Tree Professionals is fully licensed and comprehensive liability insured, securing absolute site security safeguards across all architectural elements during operations.
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>Why should tree topping be avoided?</h3>
+                    <i class="fa-solid fa-chevron-down faq-icon"></i>
+                </div>
+                <div class="faq-answer">
+                    <div class="faq-answer-content">
+                        We don't top trees! Topping starves and shocks trees, attracts insects and diseases, weakens tree limbs, creates unsafe rapid new growth, and can ruin your asset's long-term health. We prioritize proper natural thinning instead.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#faqs">FAQs</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Contact Details</h4>
+                <div class="contact-list-item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span>4297 Triangle Industrial Dr,<br>Evans, GA 30809 USA</span>
+                </div>
+                <div class="contact-list-item">
+                    <i class="fa-solid fa-phone"></i>
+                    <a href="tel:7068630059" style="color: inherit; text-decoration: none;">(706) 863-0059</a>
+                </div>
+                <div class="contact-list-item">
+                    <i class="fa-solid fa-envelope"></i>
+                    <a href="mailto:stalliontreepros@gmail.com" style="color: inherit; text-decoration: none;">stalliontreepros@gmail.com</a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Working Hours</h4>
+                <div class="contact-list-item">
+                    <i class="fa-solid fa-calendar-days"></i>
+                    <span>Mon - Sat: 8:00 AM - 5:00 PM<br><strong>Sunday: Closed</strong></span>
+                </div>
+                <div class="contact-list-item" style="color: var(--accent-gold);">
+                    <i class="fa-solid fa-clock"></i>
+                    <span>24/7 Emergency Service Hotline Available</span>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Our Location</h4>
+                <div class="map-wrapper">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2686.630069423632!2d-82.11661422708346!3d33.557637099734706!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88f82cbab3cfb83d%3A0xcac31afb3a125464!2sStallion%20Tree%20Professionals!5e1!3m2!1sen!2s!4v1782845931317!5m2!1sen!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 The Ranking Geeks. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.querySelectorAll('.faq-question').forEach(questionBlock => {
+            questionBlock.addEventListener('click', () => {
+                const item = questionBlock.parentElement;
+                
+                // Close any other open items
+                document.querySelectorAll('.faq-item').forEach(otherItem => {
+                    if (otherItem !== item) {
+                        otherItem.classList.remove('active');
+                    }
+                });
+
+                // Toggle selected FAQ element status
+                item.classList.toggle('active');
+            });
+        });
+    </script>
+</body>
+</html>
